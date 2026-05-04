@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aastha Hiwase | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">AH.</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="home" id="home">
+    <div class="home-text">
+        <p>Hello, I'm</p>
+        <h1>Aastha Hiwase</h1>
+        <h2>B.Tech Computer Science Engineer</h2>
+        <div class="home-btns">
+            <a href="#projects" class="btn">View Work</a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+        </div>
+    </div>
+    <div class="home-img">
+        <img src="portfolio.jpeg" alt="Aastha Hiwase" />
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="about-content">
+        <img src="portfolio.jpeg" alt="Aastha Hiwase" />
+        <div class="about-text">
+            <h3>Hi! I'm Aastha Hiwase</h3>
+            <p>I'm a B.Tech CSE student at GHRCEM, Amravati. I enjoy building websites and solving problems through code. Apart from coding, I love singing, dancing and participating in social service activities.</p>
+            <div class="about-info">
+                <p><i class="fas fa-graduation-cap"></i> B.Tech CSE - GHRCEM</p>
+                <p><i class="fas fa-envelope"></i> aastha.hiwase@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Amravati, Maharashtra</p>
+            </div>
+            <a href="#" class="btn">Download Resume</a>
+        </div>
+    </div>
+</section>
+
+<section class="skills" id="skills">
+    <h2 class="section-title">My <span>Skills</span></h2>
+    <div class="skills-grid">
+        <div class="skill-box">
+            <i class="fab fa-html5"></i>
+            <p>HTML</p>
+        </div>
+        <div class="skill-box">
+            <i class="fab fa-css3-alt"></i>
+            <p>CSS</p>
+        </div>
+        <div class="skill-box">
+            <i class="fab fa-python"></i>
+            <p>Python</p>
+        </div>
+        <div class="skill-box">
+            <i class="fas fa-code"></i>
+            <p>C / C++</p>
+        </div>
+        <div class="skill-box">
+            <i class="fas fa-database"></i>
+            <p>SQL</p>
+        </div>
+        <div class="skill-box">
+            <i class="fas fa-chart-bar"></i>
+            <p>Power BI</p>
+        </div>
+    </div>
+</section>
+
+<section class="projects" id="projects">
+    <h2 class="section-title">My <span>Projects</span></h2>
+    <div class="projects-grid">
+        <div class="project-card">
+            <div class="project-icon" style="background:#1a1a2e">
+                <i class="fas fa-calculator"></i>
+            </div>
+            <h3>Calculator App</h3>
+            <p>iPhone-inspired calculator using HTML, CSS & JS.</p>
+            <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-icon" style="background:#2d1b00">
+                <i class="fas fa-shirt"></i>
+            </div>
+            <h3>LUXE Fashion Page</h3>
+            <p>Luxury fashion brand landing page with animations.</p>
+            <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-icon" style="background:#0d2b0d">
+                <i class="fas fa-clipboard-check"></i>
+            </div>
+            <h3>Attendance System</h3>
+            <p>Web-based attendance management system.</p>
+            <div class="tags">
+                <span>HTML</span><span>CSS</span><span>Python</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact <span>Me</span></h2>
+    <div class="contact-wrapper">
+        <div class="contact-info">
+            <p><i class="fas fa-envelope"></i> aastha.hiwase@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +91 XXXXX XXXXX</p>
+            <p><i class="fas fa-map-marker-alt"></i> Amravati, Maharashtra</p>
+        </div>
+        <div class="contact-form">
+            <input type="text" placeholder="Your Name" id="cName" />
+            <input type="email" placeholder="Your Email" id="cEmail" />
+            <textarea placeholder="Your Message" id="cMessage"></textarea>
+            <button class="btn" onclick="sendMessage()">Send Message</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Aastha Hiwase</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
